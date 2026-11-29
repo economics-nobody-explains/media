@@ -1,21 +1,21 @@
 {
- "stand": "2026-11-28T18:50:00+01:00",
- "erzeugt": "2026-11-28T18:50+01:00",
+ "stand": "2026-11-29T18:50:00+01:00",
+ "erzeugt": "2026-11-29T18:50+01:00",
  "ziel_monat": {
   "monat": "2026-11",
   "aufrufe": 50000,
   "follower": 300
  },
  "summen": {
-  "aufrufe_7t": 1136,
-  "aufrufe_7t_vorwoche": 2739,
+  "aufrufe_7t": 357,
+  "aufrufe_7t_vorwoche": 3398,
   "aufrufe_monat": 4846,
   "follower": {
    "tiktok": 0,
    "youtube": 1
   },
   "median_aufrufe_ab_48h": {
-   "tiktok": 241,
+   "tiktok": 239.5,
    "youtube": 158.5
   }
  },
@@ -107,6 +107,11 @@
   },
   {
    "datum": "2026-11-28",
+   "tiktok": 0,
+   "youtube": null
+  },
+  {
+   "datum": "2026-11-29",
    "tiktok": 0,
    "youtube": null
   }
@@ -405,7 +410,7 @@
    "laenge_s": 38,
    "aufrufe": {
     "tiktok": 695,
-    "youtube": 58
+    "youtube": 60
    },
    "likes": {
     "tiktok": 2,
@@ -421,7 +426,7 @@
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": 21.1
+    "youtube": 23.7
    }
   },
   {
@@ -431,7 +436,7 @@
    "laenge_s": 36,
    "aufrufe": {
     "tiktok": 217,
-    "youtube": 585
+    "youtube": 586
    },
    "likes": {
     "tiktok": 1,
@@ -457,7 +462,7 @@
    "laenge_s": 35,
    "aufrufe": {
     "tiktok": 218,
-    "youtube": 188
+    "youtube": 182
    },
    "likes": {
     "tiktok": 1,
@@ -483,7 +488,7 @@
    "laenge_s": 35,
    "aufrufe": {
     "tiktok": 735,
-    "youtube": 792
+    "youtube": 794
    },
    "likes": {
     "tiktok": 6,
@@ -535,7 +540,7 @@
    "laenge_s": 34,
    "aufrufe": {
     "tiktok": 224,
-    "youtube": 126
+    "youtube": 147
    },
    "likes": {
     "tiktok": 1,
@@ -561,7 +566,7 @@
    "laenge_s": 36,
    "aufrufe": {
     "tiktok": 689,
-    "youtube": 101
+    "youtube": 108
    },
    "likes": {
     "tiktok": 1,
@@ -587,6 +592,58 @@
    "laenge_s": 36,
    "aufrufe": {
     "tiktok": 195,
+    "youtube": 21
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": 0
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 8.3
+   }
+  },
+  {
+   "teil": 24,
+   "titel": "This Chocolate Bar Shrank 10%. Spot the Trick 🍫",
+   "datum": "2026-11-27",
+   "laenge_s": 35,
+   "aufrufe": {
+    "tiktok": 197,
+    "youtube": 231
+   },
+   "likes": {
+    "tiktok": 2,
+    "youtube": 1
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 11.4
+   }
+  },
+  {
+   "teil": 25,
+   "titel": "This Stock Went 8x in 6 Months. Then Newton Lost 📉",
+   "datum": "2026-11-28",
+   "laenge_s": 34,
+   "aufrufe": {
+    "tiktok": 711,
     "youtube": null
    },
    "likes": {
@@ -607,36 +664,10 @@
    }
   },
   {
-   "teil": 24,
-   "titel": "This Chocolate Bar Shrank 10%. Spot the Trick 🍫",
-   "datum": "2026-11-27",
-   "laenge_s": 35,
-   "aufrufe": {
-    "tiktok": 197,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": 2,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "teilen": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
-   "teil": 25,
-   "titel": "This Stock Went 8x in 6 Months. Then Newton Lost 📉",
-   "datum": "2026-11-28",
-   "laenge_s": 34,
+   "teil": 26,
+   "titel": "Japan Owes 207% of Its Economy. Why Isn't It Broke? 🇯🇵",
+   "datum": "2026-11-29",
+   "laenge_s": 34.5,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -661,18 +692,6 @@
  ],
  "naechste_posts": [
   {
-   "teil": 26,
-   "titel": "Japan Owes 207% of Its Economy. Why Isn't It Broke? 🇯🇵",
-   "plattform": "youtube",
-   "datum": "2026-11-29T16:00:00+01:00"
-  },
-  {
-   "teil": 26,
-   "titel": "Japan Owes 207% of Its Economy. Why Isn't It Broke? 🇯🇵",
-   "plattform": "tiktok",
-   "datum": "2026-11-29T18:00:00+01:00"
-  },
-  {
    "teil": 27,
    "titel": "60% of What You Buy at IKEA Was Never on Your List 🛒",
    "plattform": "youtube",
@@ -695,7 +714,19 @@
    "titel": "Prices Rose 313,000,000% in ONE Month 🇷🇸",
    "plattform": "tiktok",
    "datum": "2026-12-01T18:00:00+01:00"
+  },
+  {
+   "teil": 29,
+   "titel": "$64.8 Billion on Paper. $200 Million in the Bank 🚩",
+   "plattform": "youtube",
+   "datum": "2026-12-02T16:00:00+01:00"
+  },
+  {
+   "teil": 29,
+   "titel": "$64.8 Billion on Paper. $200 Million in the Bank 🚩",
+   "plattform": "tiktok",
+   "datum": "2026-12-02T18:00:00+01:00"
   }
  ],
- "geplant_bis": "2026-12-02T18:00:00+01:00"
+ "geplant_bis": "2026-12-05T18:00:00+01:00"
 }
