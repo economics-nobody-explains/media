@@ -1,21 +1,21 @@
 {
- "stand": "2026-11-29T18:50:00+01:00",
- "erzeugt": "2026-11-29T18:50+01:00",
+ "stand": "2026-11-30T19:00:00+01:00",
+ "erzeugt": "2026-11-30T18:51+01:00",
  "ziel_monat": {
   "monat": "2026-11",
   "aufrufe": 50000,
   "follower": 300
  },
  "summen": {
-  "aufrufe_7t": 357,
-  "aufrufe_7t_vorwoche": 3398,
-  "aufrufe_monat": 4846,
+  "aufrufe_7t": 543,
+  "aufrufe_7t_vorwoche": 2416,
+  "aufrufe_monat": 5134,
   "follower": {
    "tiktok": 0,
    "youtube": 1
   },
   "median_aufrufe_ab_48h": {
-   "tiktok": 239.5,
+   "tiktok": 241,
    "youtube": 158.5
   }
  },
@@ -98,20 +98,25 @@
   {
    "datum": "2026-11-26",
    "tiktok": null,
-   "youtube": null
+   "youtube": 47
   },
   {
    "datum": "2026-11-27",
-   "tiktok": 0,
-   "youtube": null
+   "tiktok": null,
+   "youtube": 241
   },
   {
    "datum": "2026-11-28",
-   "tiktok": 0,
+   "tiktok": null,
    "youtube": null
   },
   {
    "datum": "2026-11-29",
+   "tiktok": null,
+   "youtube": null
+  },
+  {
+   "datum": "2026-11-30",
    "tiktok": 0,
    "youtube": null
   }
@@ -643,7 +648,7 @@
    "datum": "2026-11-28",
    "laenge_s": 34,
    "aufrufe": {
-    "tiktok": 711,
+    "tiktok": 712,
     "youtube": null
    },
    "likes": {
@@ -669,6 +674,32 @@
    "datum": "2026-11-29",
    "laenge_s": 34.5,
    "aufrufe": {
+    "tiktok": 224,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 27,
+   "titel": "60% of What You Buy at IKEA Was Never on Your List 🛒",
+   "datum": "2026-11-30",
+   "laenge_s": 27.9,
+   "aufrufe": {
     "tiktok": null,
     "youtube": null
    },
@@ -692,18 +723,6 @@
  ],
  "naechste_posts": [
   {
-   "teil": 27,
-   "titel": "60% of What You Buy at IKEA Was Never on Your List 🛒",
-   "plattform": "youtube",
-   "datum": "2026-11-30T16:00:00+01:00"
-  },
-  {
-   "teil": 27,
-   "titel": "60% of What You Buy at IKEA Was Never on Your List 🛒",
-   "plattform": "tiktok",
-   "datum": "2026-11-30T18:00:00+01:00"
-  },
-  {
    "teil": 28,
    "titel": "Prices Rose 313,000,000% in ONE Month 🇷🇸",
    "plattform": "youtube",
@@ -726,6 +745,18 @@
    "titel": "$64.8 Billion on Paper. $200 Million in the Bank 🚩",
    "plattform": "tiktok",
    "datum": "2026-12-02T18:00:00+01:00"
+  },
+  {
+   "teil": 30,
+   "titel": "One Tulip Bulb Cost 10,000 Guilders. Then It Crashed 🌷",
+   "plattform": "youtube",
+   "datum": "2026-12-03T16:00:00+01:00"
+  },
+  {
+   "teil": 30,
+   "titel": "One Tulip Bulb Cost 10,000 Guilders. Then It Crashed 🌷",
+   "plattform": "tiktok",
+   "datum": "2026-12-03T18:00:00+01:00"
   }
  ],
  "geplant_bis": "2026-12-05T18:00:00+01:00"
