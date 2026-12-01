@@ -1,24 +1,50 @@
 {
- "stand": "2026-11-30T19:00:00+01:00",
- "erzeugt": "2026-12-01T09:25+01:00",
+ "stand": "2026-12-01T18:55:00+01:00",
+ "erzeugt": "2026-12-01T18:51+01:00",
  "ziel_monat": {
   "monat": "2026-12",
   "aufrufe": 300000,
   "follower": 1000
  },
  "summen": {
-  "aufrufe_7t": 425,
+  "aufrufe_7t": 524,
   "aufrufe_7t_vorwoche": 2160,
-  "aufrufe_monat": null,
+  "aufrufe_monat": 0,
   "follower": {
    "tiktok": 0,
    "youtube": 1
   },
   "median_aufrufe_ab_48h": {
-   "tiktok": 241,
-   "youtube": 158.5
+   "tiktok": 239.5,
+   "youtube": 151.0
   }
  },
+ "kanaele": [
+  {
+   "id": "ene",
+   "name": "Economics Nobody Explains",
+   "sprache": "en",
+   "status": "aktiv",
+   "follower": {
+    "tiktok": 0,
+    "youtube": 1
+   }
+  },
+  {
+   "id": "de",
+   "name": "3 Sekunden Quiz",
+   "sprache": "de",
+   "status": "wartet auf Konten",
+   "follower": null
+  },
+  {
+   "id": "geo",
+   "name": "3 Second Geography",
+   "sprache": "en",
+   "status": "wartet auf Konten",
+   "follower": null
+  }
+ ],
  "taeglich": [
   {
    "datum": "2026-11-11",
@@ -108,7 +134,7 @@
   {
    "datum": "2026-11-28",
    "tiktok": null,
-   "youtube": null
+   "youtube": 99
   },
   {
    "datum": "2026-11-29",
@@ -119,11 +145,17 @@
    "datum": "2026-11-30",
    "tiktok": 0,
    "youtube": null
+  },
+  {
+   "datum": "2026-12-01",
+   "tiktok": 0,
+   "youtube": null
   }
  ],
  "videos": [
   {
    "teil": 1,
+   "kanal": "ene",
    "titel": "McDonald's Is Actually a Landlord 🍔",
    "datum": "2026-11-11",
    "laenge_s": 49,
@@ -150,6 +182,7 @@
   },
   {
    "teil": 2,
+   "kanal": "ene",
    "titel": "The Word FREE Switches Off Your Brain 🧠",
    "datum": "2026-11-12",
    "laenge_s": 52,
@@ -176,6 +209,7 @@
   },
   {
    "teil": 3,
+   "kanal": "ene",
    "titel": "$100 Trillion – And Still Broke 💸",
    "datum": "2026-11-13",
    "laenge_s": 58,
@@ -202,6 +236,7 @@
   },
   {
    "teil": 4,
+   "kanal": "ene",
    "titel": "This Offer Exists to Manipulate You 🎯",
    "datum": "2026-11-14",
    "laenge_s": 57,
@@ -228,6 +263,7 @@
   },
   {
    "teil": 5,
+   "kanal": "ene",
    "titel": "The Most Expensive “No” in History 🎬",
    "datum": "2026-11-15",
    "laenge_s": 57,
@@ -254,6 +290,7 @@
   },
   {
    "teil": 6,
+   "kanal": "ene",
    "titel": "Why a Higher Price Sold Better 🏷️",
    "datum": "2026-11-16",
    "laenge_s": 54,
@@ -280,6 +317,7 @@
   },
   {
    "teil": 7,
+   "kanal": "ene",
    "titel": "He Gave Away So Much Gold, the Price Fell 👑",
    "datum": "2026-11-17",
    "laenge_s": 57,
@@ -306,6 +344,7 @@
   },
   {
    "teil": 8,
+   "kanal": "ene",
    "titel": "Your Bank Doesn't Lend Out Your Savings 🏦",
    "datum": "2026-11-18",
    "laenge_s": 56,
@@ -332,6 +371,7 @@
   },
   {
    "teil": 9,
+   "kanal": "ene",
    "titel": "This Bounty Created MORE Rats 🐀",
    "datum": "2026-11-18",
    "laenge_s": 55,
@@ -358,6 +398,7 @@
   },
   {
    "teil": 10,
+   "kanal": "ene",
    "titel": "Kodak Invented the Digital Camera – and Went Broke 📸",
    "datum": "2026-11-19",
    "laenge_s": 55,
@@ -384,12 +425,13 @@
   },
   {
    "teil": 11,
+   "kanal": "ene",
    "titel": "Worse Than Zimbabwe: 100 Quintillion 💸",
    "datum": "2026-11-17",
    "laenge_s": 60,
    "aufrufe": {
     "tiktok": 245,
-    "youtube": 208
+    "youtube": 210
    },
    "likes": {
     "tiktok": 1,
@@ -410,6 +452,7 @@
   },
   {
    "teil": 12,
+   "kanal": "ene",
    "titel": "The Euro Lost 30% in Minutes 🇨🇭",
    "datum": "2026-11-19",
    "laenge_s": 38,
@@ -436,6 +479,7 @@
   },
   {
    "teil": 17,
+   "kanal": "ene",
    "titel": "This Bread Cost 200 Billion Marks 🍞",
    "datum": "2026-11-20",
    "laenge_s": 36,
@@ -462,6 +506,7 @@
   },
   {
    "teil": 18,
+   "kanal": "ene",
    "titel": "Why Costco Will Never Raise This $1.50 Hot Dog 🌭",
    "datum": "2026-11-21",
    "laenge_s": 35,
@@ -488,12 +533,13 @@
   },
   {
    "teil": 19,
+   "kanal": "ene",
    "titel": "Every Country Is in Debt. So Who Do They Owe? 🌍",
    "datum": "2026-11-22",
    "laenge_s": 35,
    "aufrufe": {
     "tiktok": 735,
-    "youtube": 794
+    "youtube": 805
    },
    "likes": {
     "tiktok": 6,
@@ -505,15 +551,16 @@
    },
    "teilen": {
     "tiktok": 0,
-    "youtube": 0
+    "youtube": 1
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": 28.6
+    "youtube": 31.4
    }
   },
   {
    "teil": 20,
+   "kanal": "ene",
    "titel": "$100 Becomes $150 in 45 Days. What Could Go Wrong? 💸",
    "datum": "2026-11-23",
    "laenge_s": 35,
@@ -540,6 +587,7 @@
   },
   {
    "teil": 21,
+   "kanal": "ene",
    "titel": "How a $429 Bread Maker Sold the $275 One 🍞",
    "datum": "2026-11-24",
    "laenge_s": 34,
@@ -566,12 +614,13 @@
   },
   {
    "teil": 22,
+   "kanal": "ene",
    "titel": "Brazil Fixed 2,500% Inflation With Fake Money 🇧🇷",
    "datum": "2026-11-25",
    "laenge_s": 36,
    "aufrufe": {
-    "tiktok": 689,
-    "youtube": 108
+    "tiktok": 691,
+    "youtube": 107
    },
    "likes": {
     "tiktok": 1,
@@ -592,6 +641,7 @@
   },
   {
    "teil": 23,
+   "kanal": "ene",
    "titel": "A Bank Offered Mortgages at MINUS 0.5% 🇩🇰",
    "datum": "2026-11-26",
    "laenge_s": 36,
@@ -618,12 +668,13 @@
   },
   {
    "teil": 24,
+   "kanal": "ene",
    "titel": "This Chocolate Bar Shrank 10%. Spot the Trick 🍫",
    "datum": "2026-11-27",
    "laenge_s": 35,
    "aufrufe": {
     "tiktok": 197,
-    "youtube": 231
+    "youtube": 282
    },
    "likes": {
     "tiktok": 2,
@@ -644,37 +695,66 @@
   },
   {
    "teil": 25,
+   "kanal": "ene",
    "titel": "This Stock Went 8x in 6 Months. Then Newton Lost 📉",
    "datum": "2026-11-28",
    "laenge_s": 34,
    "aufrufe": {
     "tiktok": 712,
-    "youtube": null
+    "youtube": 51
    },
    "likes": {
     "tiktok": 1,
-    "youtube": null
+    "youtube": 0
    },
    "kommentare": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "teilen": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": null
+    "youtube": 14.7
    }
   },
   {
    "teil": 26,
+   "kanal": "ene",
    "titel": "Japan Owes 207% of Its Economy. Why Isn't It Broke? 🇯🇵",
    "datum": "2026-11-29",
    "laenge_s": 34.5,
    "aufrufe": {
     "tiktok": 224,
+    "youtube": 129
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": 0
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 20.3
+   }
+  },
+  {
+   "teil": 27,
+   "kanal": "ene",
+   "titel": "60% of What You Buy at IKEA Was Never on Your List 🛒",
+   "datum": "2026-11-30",
+   "laenge_s": 27.9,
+   "aufrufe": {
+    "tiktok": 225,
     "youtube": null
    },
    "likes": {
@@ -695,10 +775,11 @@
    }
   },
   {
-   "teil": 27,
-   "titel": "60% of What You Buy at IKEA Was Never on Your List 🛒",
-   "datum": "2026-11-30",
-   "laenge_s": 27.9,
+   "teil": 28,
+   "kanal": "ene",
+   "titel": "Prices Rose 313,000,000% in ONE Month 🇷🇸",
+   "datum": "2026-12-01",
+   "laenge_s": 31.3,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -723,40 +804,46 @@
  ],
  "naechste_posts": [
   {
-   "teil": 28,
-   "titel": "Prices Rose 313,000,000% in ONE Month 🇷🇸",
-   "plattform": "youtube",
-   "datum": "2026-12-01T16:00:00+01:00"
-  },
-  {
-   "teil": 28,
-   "titel": "Prices Rose 313,000,000% in ONE Month 🇷🇸",
-   "plattform": "tiktok",
-   "datum": "2026-12-01T18:00:00+01:00"
-  },
-  {
    "teil": 33,
+   "kanal": "ene",
    "titel": "Which Costs More? 🍔 Big Mac Quiz #1 (Round 4 Is a Trap)",
    "plattform": "youtube",
    "datum": "2026-12-01T20:00:00+01:00"
   },
   {
    "teil": 33,
+   "kanal": "ene",
    "titel": "Which Costs More? 🍔 Big Mac Quiz #1 (Round 4 Is a Trap)",
    "plattform": "tiktok",
    "datum": "2026-12-01T20:30:00+01:00"
   },
   {
    "teil": 34,
+   "kanal": "ene",
    "titel": "Who Is Richer? 💰 Country Quiz #1 (Round 2 Is Closer Than You Think)",
    "plattform": "youtube",
    "datum": "2026-12-02T12:00:00+01:00"
   },
   {
    "teil": 34,
+   "kanal": "ene",
    "titel": "Who Is Richer? 💰 Country Quiz #1 (Round 2 Is Closer Than You Think)",
    "plattform": "tiktok",
    "datum": "2026-12-02T12:30:00+01:00"
+  },
+  {
+   "teil": 29,
+   "kanal": "ene",
+   "titel": "$64.8 Billion on Paper. $200 Million in the Bank 🚩",
+   "plattform": "youtube",
+   "datum": "2026-12-02T16:00:00+01:00"
+  },
+  {
+   "teil": 29,
+   "kanal": "ene",
+   "titel": "$64.8 Billion on Paper. $200 Million in the Bank 🚩",
+   "plattform": "tiktok",
+   "datum": "2026-12-02T18:00:00+01:00"
   }
  ],
  "geplant_bis": "2026-12-05T18:00:00+01:00"
