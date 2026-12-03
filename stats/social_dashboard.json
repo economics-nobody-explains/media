@@ -1,22 +1,22 @@
 {
- "stand": "2026-12-01T18:55:00+01:00",
- "erzeugt": "2026-12-01T18:51+01:00",
+ "stand": "2026-12-03T18:52:00+01:00",
+ "erzeugt": "2026-12-03T18:50+01:00",
  "ziel_monat": {
   "monat": "2026-12",
   "aufrufe": 300000,
   "follower": 1000
  },
  "summen": {
-  "aufrufe_7t": 524,
-  "aufrufe_7t_vorwoche": 2160,
+  "aufrufe_7t": 601,
+  "aufrufe_7t_vorwoche": 1974,
   "aufrufe_monat": 0,
   "follower": {
    "tiktok": 0,
-   "youtube": 1
+   "youtube": 2
   },
   "median_aufrufe_ab_48h": {
    "tiktok": 239.5,
-   "youtube": 151.0
+   "youtube": 155
   }
  },
  "kanaele": [
@@ -27,22 +27,28 @@
    "status": "aktiv",
    "follower": {
     "tiktok": 0,
-    "youtube": 1
+    "youtube": 2
    }
   },
   {
    "id": "de",
    "name": "3 Sekunden Quiz",
    "sprache": "de",
-   "status": "wartet auf Konten",
-   "follower": null
+   "status": "aktiv",
+   "follower": {
+    "tiktok": 0,
+    "youtube": 0
+   }
   },
   {
    "id": "geo",
    "name": "3 Second Geography",
    "sprache": "en",
-   "status": "wartet auf Konten",
-   "follower": null
+   "status": "aktiv",
+   "follower": {
+    "tiktok": 0,
+    "youtube": 0
+   }
   }
  ],
  "taeglich": [
@@ -139,17 +145,27 @@
   {
    "datum": "2026-11-29",
    "tiktok": null,
-   "youtube": null
+   "youtube": 147
   },
   {
    "datum": "2026-11-30",
-   "tiktok": 0,
-   "youtube": null
+   "tiktok": null,
+   "youtube": 114
   },
   {
    "datum": "2026-12-01",
    "tiktok": 0,
    "youtube": null
+  },
+  {
+   "datum": "2026-12-02",
+   "tiktok": 0,
+   "youtube": null
+  },
+  {
+   "datum": "2026-12-03",
+   "tiktok": 0,
+   "youtube": 0
   }
  ],
  "videos": [
@@ -539,7 +555,7 @@
    "laenge_s": 35,
    "aufrufe": {
     "tiktok": 735,
-    "youtube": 805
+    "youtube": 806
    },
    "likes": {
     "tiktok": 6,
@@ -674,7 +690,7 @@
    "laenge_s": 35,
    "aufrufe": {
     "tiktok": 197,
-    "youtube": 282
+    "youtube": 279
    },
    "likes": {
     "tiktok": 2,
@@ -701,7 +717,7 @@
    "laenge_s": 34,
    "aufrufe": {
     "tiktok": 712,
-    "youtube": 51
+    "youtube": 52
    },
    "likes": {
     "tiktok": 1,
@@ -717,7 +733,7 @@
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": 14.7
+    "youtube": 11.8
    }
   },
   {
@@ -728,7 +744,7 @@
    "laenge_s": 34.5,
    "aufrufe": {
     "tiktok": 224,
-    "youtube": 129
+    "youtube": 156
    },
    "likes": {
     "tiktok": 1,
@@ -755,6 +771,141 @@
    "laenge_s": 27.9,
    "aufrufe": {
     "tiktok": 225,
+    "youtube": 85
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": 0
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 7.2
+   }
+  },
+  {
+   "teil": 28,
+   "kanal": "ene",
+   "titel": "Prices Rose 313,000,000% in ONE Month 🇷🇸",
+   "datum": "2026-12-01",
+   "laenge_s": 31.3,
+   "aufrufe": {
+    "tiktok": 714,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 2,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 29,
+   "kanal": "ene",
+   "titel": "$64.8 Billion on Paper. $200 Million in the Bank 🚩",
+   "datum": "2026-12-02",
+   "laenge_s": 36.4,
+   "aufrufe": {
+    "tiktok": 212,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 2,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 30,
+   "kanal": "ene",
+   "titel": "One Tulip Bulb Cost 10,000 Guilders. Then It Crashed 🌷",
+   "datum": "2026-12-03",
+   "laenge_s": 30.5,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 33,
+   "kanal": "ene",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #1 (Round 4 Is a Trap)",
+   "datum": "2026-12-01",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": 741,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 2,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 34,
+   "kanal": "ene",
+   "titel": "Who Is Richer? 💰 Country Quiz #1 (Round 2 Is Closer Than You Think)",
+   "datum": "2026-12-02",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": 245,
     "youtube": null
    },
    "likes": {
@@ -775,11 +926,92 @@
    }
   },
   {
-   "teil": 28,
+   "teil": 35,
    "kanal": "ene",
-   "titel": "Prices Rose 313,000,000% in ONE Month 🇷🇸",
-   "datum": "2026-12-01",
-   "laenge_s": 31.3,
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #2 (Round 2 Fools Most People)",
+   "datum": "2026-12-02",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": 207,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 36,
+   "kanal": "ene",
+   "titel": "Who Is Richer? 💰 Country Quiz #2 (Watch Out for Round 2)",
+   "datum": "2026-12-03",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 42,
+   "kanal": "de",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #1 (Runde 2: nur 3 % Unterschied)",
+   "datum": "2026-12-03",
+   "laenge_s": 20.0,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 47,
+   "kanal": "geo",
+   "titel": "More People? 🌍 Geography Quiz #1 (Round 4 Is a Trap)",
+   "datum": "2026-12-03",
+   "laenge_s": 25.5,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -804,47 +1036,47 @@
  ],
  "naechste_posts": [
   {
-   "teil": 33,
+   "teil": 37,
    "kanal": "ene",
-   "titel": "Which Costs More? 🍔 Big Mac Quiz #1 (Round 4 Is a Trap)",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #3 (Round 2 Is Almost a Tie)",
    "plattform": "youtube",
-   "datum": "2026-12-01T20:00:00+01:00"
+   "datum": "2026-12-03T20:00:00+01:00"
   },
   {
-   "teil": 33,
-   "kanal": "ene",
-   "titel": "Which Costs More? 🍔 Big Mac Quiz #1 (Round 4 Is a Trap)",
-   "plattform": "tiktok",
-   "datum": "2026-12-01T20:30:00+01:00"
-  },
-  {
-   "teil": 34,
-   "kanal": "ene",
-   "titel": "Who Is Richer? 💰 Country Quiz #1 (Round 2 Is Closer Than You Think)",
+   "teil": 43,
+   "kanal": "de",
+   "titel": "Mehr Einwohner? 🌍 Länder-Quiz #1 (Runde 4 ist eine Falle)",
    "plattform": "youtube",
-   "datum": "2026-12-02T12:00:00+01:00"
+   "datum": "2026-12-03T20:00:00+01:00"
   },
   {
-   "teil": 34,
-   "kanal": "ene",
-   "titel": "Who Is Richer? 💰 Country Quiz #1 (Round 2 Is Closer Than You Think)",
-   "plattform": "tiktok",
-   "datum": "2026-12-02T12:30:00+01:00"
-  },
-  {
-   "teil": 29,
-   "kanal": "ene",
-   "titel": "$64.8 Billion on Paper. $200 Million in the Bank 🚩",
+   "teil": 48,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #1 (Round 4 Is a Trap)",
    "plattform": "youtube",
-   "datum": "2026-12-02T16:00:00+01:00"
+   "datum": "2026-12-03T20:00:00+01:00"
   },
   {
-   "teil": 29,
+   "teil": 37,
    "kanal": "ene",
-   "titel": "$64.8 Billion on Paper. $200 Million in the Bank 🚩",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #3 (Round 2 Is Almost a Tie)",
    "plattform": "tiktok",
-   "datum": "2026-12-02T18:00:00+01:00"
+   "datum": "2026-12-03T20:30:00+01:00"
+  },
+  {
+   "teil": 43,
+   "kanal": "de",
+   "titel": "Mehr Einwohner? 🌍 Länder-Quiz #1 (Runde 4 ist eine Falle)",
+   "plattform": "tiktok",
+   "datum": "2026-12-03T20:30:00+01:00"
+  },
+  {
+   "teil": 48,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #1 (Round 4 Is a Trap)",
+   "plattform": "tiktok",
+   "datum": "2026-12-03T20:30:00+01:00"
   }
  ],
- "geplant_bis": "2026-12-05T18:00:00+01:00"
+ "geplant_bis": "2026-12-06T20:30:00+01:00"
 }
