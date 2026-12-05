@@ -1,22 +1,22 @@
 {
- "stand": "2026-12-04T18:52:00+01:00",
- "erzeugt": "2026-12-04T18:51+01:00",
+ "stand": "2026-12-05T18:52:00+01:00",
+ "erzeugt": "2026-12-05T18:50+01:00",
  "ziel_monat": {
   "monat": "2026-12",
   "aufrufe": 300000,
   "follower": 1000
  },
  "summen": {
-  "aufrufe_7t": 550,
-  "aufrufe_7t_vorwoche": 1618,
-  "aufrufe_monat": 190,
+  "aufrufe_7t": 3559,
+  "aufrufe_7t_vorwoche": 1523,
+  "aufrufe_monat": 3298,
   "follower": {
-   "tiktok": 2,
-   "youtube": 4
+   "tiktok": 7,
+   "youtube": 10
   },
   "median_aufrufe_ab_48h": {
-   "tiktok": 241,
-   "youtube": 155
+   "tiktok": 235.0,
+   "youtube": 176.0
   }
  },
  "kanaele": [
@@ -26,8 +26,8 @@
    "sprache": "en",
    "status": "aktiv",
    "follower": {
-    "tiktok": 1,
-    "youtube": 3
+    "tiktok": 3,
+    "youtube": 5
    }
   },
   {
@@ -36,8 +36,8 @@
    "sprache": "de",
    "status": "aktiv",
    "follower": {
-    "tiktok": 1,
-    "youtube": 0
+    "tiktok": 3,
+    "youtube": 4
    }
   },
   {
@@ -46,7 +46,7 @@
    "sprache": "en",
    "status": "aktiv",
    "follower": {
-    "tiktok": 0,
+    "tiktok": 1,
     "youtube": 1
    }
   }
@@ -159,8 +159,8 @@
   },
   {
    "datum": "2026-12-02",
-   "tiktok": 0,
-   "youtube": null
+   "tiktok": null,
+   "youtube": 3108
   },
   {
    "datum": "2026-12-03",
@@ -169,6 +169,11 @@
   },
   {
    "datum": "2026-12-04",
+   "tiktok": 0,
+   "youtube": 0
+  },
+  {
+   "datum": "2026-12-05",
    "tiktok": 0,
    "youtube": 0
   }
@@ -452,7 +457,7 @@
    "laenge_s": 60,
    "aufrufe": {
     "tiktok": 245,
-    "youtube": 210
+    "youtube": 212
    },
    "likes": {
     "tiktok": 1,
@@ -560,7 +565,7 @@
    "laenge_s": 35,
    "aufrufe": {
     "tiktok": 735,
-    "youtube": 806
+    "youtube": 808
    },
    "likes": {
     "tiktok": 6,
@@ -641,7 +646,7 @@
    "laenge_s": 36,
    "aufrufe": {
     "tiktok": 691,
-    "youtube": 107
+    "youtube": 109
    },
    "likes": {
     "tiktok": 1,
@@ -722,7 +727,7 @@
    "laenge_s": 34,
    "aufrufe": {
     "tiktok": 712,
-    "youtube": 51
+    "youtube": 52
    },
    "likes": {
     "tiktok": 1,
@@ -738,7 +743,7 @@
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": 14.7
+    "youtube": 11.8
    }
   },
   {
@@ -749,7 +754,7 @@
    "laenge_s": 34.5,
    "aufrufe": {
     "tiktok": 224,
-    "youtube": 165
+    "youtube": 166
    },
    "likes": {
     "tiktok": 1,
@@ -776,7 +781,7 @@
    "laenge_s": 27.9,
    "aufrufe": {
     "tiktok": 225,
-    "youtube": 87
+    "youtube": 94
    },
    "likes": {
     "tiktok": 1,
@@ -802,8 +807,8 @@
    "datum": "2026-12-01",
    "laenge_s": 31.3,
    "aufrufe": {
-    "tiktok": 714,
-    "youtube": 175
+    "tiktok": 715,
+    "youtube": 179
    },
    "likes": {
     "tiktok": 2,
@@ -819,7 +824,7 @@
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": 3.2
+    "youtube": 6.4
    }
   },
   {
@@ -829,7 +834,61 @@
    "datum": "2026-12-02",
    "laenge_s": 36.4,
    "aufrufe": {
-    "tiktok": 212,
+    "tiktok": 213,
+    "youtube": 173
+   },
+   "likes": {
+    "tiktok": 2,
+    "youtube": 1
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 8.2
+   }
+  },
+  {
+   "teil": 30,
+   "kanal": "ene",
+   "titel": "One Tulip Bulb Cost 10,000 Guilders. Then It Crashed 🌷",
+   "datum": "2026-12-03",
+   "laenge_s": 30.5,
+   "aufrufe": {
+    "tiktok": 189,
+    "youtube": 191
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": 0
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 13.1
+   }
+  },
+  {
+   "teil": 31,
+   "kanal": "ene",
+   "titel": "Sweden Raised Interest to 500%. It Still Lost 🇸🇪",
+   "datum": "2026-12-04",
+   "laenge_s": 35.9,
+   "aufrufe": {
+    "tiktok": 758,
     "youtube": null
    },
    "likes": {
@@ -850,38 +909,11 @@
    }
   },
   {
-   "teil": 30,
+   "teil": 32,
    "kanal": "ene",
-   "titel": "One Tulip Bulb Cost 10,000 Guilders. Then It Crashed 🌷",
-   "datum": "2026-12-03",
-   "laenge_s": 30.5,
-   "aufrufe": {
-    "tiktok": 188,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": 1,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "teilen": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
-   "teil": 31,
-   "kanal": "ene",
-   "titel": "Sweden Raised Interest to 500%. It Still Lost 🇸🇪",
-   "datum": "2026-12-04",
-   "laenge_s": 35.9,
+   "titel": "Diamonds Aren't Rare. So Why Do They Cost So Much? 💎",
+   "datum": "2026-12-05",
+   "laenge_s": 34.9,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -910,12 +942,66 @@
    "datum": "2026-12-01",
    "laenge_s": 25.5,
    "aufrufe": {
-    "tiktok": 741,
-    "youtube": 4
+    "tiktok": 742,
+    "youtube": 755
    },
    "likes": {
     "tiktok": 2,
+    "youtube": 6
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 1
+   },
+   "teilen": {
+    "tiktok": 0,
     "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 31.4
+   }
+  },
+  {
+   "teil": 34,
+   "kanal": "ene",
+   "titel": "Who Is Richer? 💰 Country Quiz #1 (Round 2 Is Closer Than You Think)",
+   "datum": "2026-12-02",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": 248,
+    "youtube": 1302
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": 10
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 31.4
+   }
+  },
+  {
+   "teil": 35,
+   "kanal": "ene",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #2 (Round 2 Fools Most People)",
+   "datum": "2026-12-02",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": 212,
+    "youtube": 1248
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": 8
    },
    "kommentare": {
     "tiktok": 0,
@@ -931,67 +1017,94 @@
    }
   },
   {
-   "teil": 34,
-   "kanal": "ene",
-   "titel": "Who Is Richer? 💰 Country Quiz #1 (Round 2 Is Closer Than You Think)",
-   "datum": "2026-12-02",
-   "laenge_s": 25.5,
-   "aufrufe": {
-    "tiktok": 245,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": 1,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "teilen": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
-   "teil": 35,
-   "kanal": "ene",
-   "titel": "Which Costs More? 🍔 Big Mac Quiz #2 (Round 2 Fools Most People)",
-   "datum": "2026-12-02",
-   "laenge_s": 25.5,
-   "aufrufe": {
-    "tiktok": 210,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": 1,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "teilen": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
    "teil": 36,
    "kanal": "ene",
    "titel": "Who Is Richer? 💰 Country Quiz #2 (Watch Out for Round 2)",
    "datum": "2026-12-03",
    "laenge_s": 25.5,
    "aufrufe": {
-    "tiktok": 225,
+    "tiktok": 232,
+    "youtube": 1060
+   },
+   "likes": {
+    "tiktok": 9,
+    "youtube": 3
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 2,
+    "youtube": 2
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 35.3
+   }
+  },
+  {
+   "teil": 37,
+   "kanal": "ene",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #3 (Round 2 Is Almost a Tie)",
+   "datum": "2026-12-03",
+   "laenge_s": 28.0,
+   "aufrufe": {
+    "tiktok": 233,
+    "youtube": 1038
+   },
+   "likes": {
+    "tiktok": 5,
+    "youtube": 7
+   },
+   "kommentare": {
+    "tiktok": 1,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 32.1
+   }
+  },
+  {
+   "teil": 38,
+   "kanal": "ene",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #4 (Round 2 Is Decided by 5 Cents)",
+   "datum": "2026-12-04",
+   "laenge_s": 37.5,
+   "aufrufe": {
+    "tiktok": 715,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 5,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 2,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 39,
+   "kanal": "ene",
+   "titel": "Who Is Richer? 💰 Country Quiz #3 (Two Rounds Are Almost a Tie)",
+   "datum": "2026-12-04",
+   "laenge_s": 36.0,
+   "aufrufe": {
+    "tiktok": 718,
     "youtube": null
    },
    "likes": {
@@ -1003,33 +1116,6 @@
     "youtube": null
    },
    "teilen": {
-    "tiktok": 2,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
-   "teil": 37,
-   "kanal": "ene",
-   "titel": "Which Costs More? 🍔 Big Mac Quiz #3 (Round 2 Is Almost a Tie)",
-   "datum": "2026-12-03",
-   "laenge_s": 28.0,
-   "aufrufe": {
-    "tiktok": 231,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": 5,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": 1,
-    "youtube": null
-   },
-   "teilen": {
     "tiktok": 0,
     "youtube": null
    },
@@ -1039,11 +1125,11 @@
    }
   },
   {
-   "teil": 38,
+   "teil": 40,
    "kanal": "ene",
-   "titel": "Which Costs More? 🍔 Big Mac Quiz #4 (Round 2 Is Decided by 5 Cents)",
-   "datum": "2026-12-04",
-   "laenge_s": 37.5,
+   "titel": "Who Is Richer? 💰 Country Quiz #4 (Round 2: Only 3% Apart)",
+   "datum": "2026-12-05",
+   "laenge_s": 31.5,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -1072,7 +1158,7 @@
    "datum": "2026-12-03",
    "laenge_s": 20.0,
    "aufrufe": {
-    "tiktok": 0,
+    "tiktok": 1,
     "youtube": null
    },
    "likes": {
@@ -1099,11 +1185,11 @@
    "datum": "2026-12-03",
    "laenge_s": 28.5,
    "aufrufe": {
-    "tiktok": 555,
+    "tiktok": 584,
     "youtube": null
    },
    "likes": {
-    "tiktok": 5,
+    "tiktok": 8,
     "youtube": null
    },
    "kommentare": {
@@ -1125,6 +1211,60 @@
    "titel": "Mehr Einwohner? 🌍 Länder-Quiz #2 (Runde 4 ist eine Falle)",
    "datum": "2026-12-04",
    "laenge_s": 31.5,
+   "aufrufe": {
+    "tiktok": 827,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 15,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 45,
+   "kanal": "de",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #2 (Runde 2 ist fast ein Unentschieden)",
+   "datum": "2026-12-04",
+   "laenge_s": 38.0,
+   "aufrufe": {
+    "tiktok": 348,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 4,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 46,
+   "kanal": "de",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #3 (Runde 2: nur 5 % Unterschied)",
+   "datum": "2026-12-05",
+   "laenge_s": 37.5,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -1153,7 +1293,7 @@
    "datum": "2026-12-03",
    "laenge_s": 25.5,
    "aufrufe": {
-    "tiktok": 0,
+    "tiktok": 3,
     "youtube": null
    },
    "likes": {
@@ -1180,15 +1320,15 @@
    "datum": "2026-12-03",
    "laenge_s": 22.5,
    "aufrufe": {
-    "tiktok": 299,
+    "tiktok": 904,
     "youtube": null
    },
    "likes": {
-    "tiktok": 4,
+    "tiktok": 19,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": 2,
+    "tiktok": 4,
     "youtube": null
    },
    "teilen": {
@@ -1206,6 +1346,60 @@
    "titel": "Which Is Bigger? 🗺️ Geography Quiz #2 (Round 4 Is a Trap)",
    "datum": "2026-12-04",
    "laenge_s": 36.0,
+   "aufrufe": {
+    "tiktok": 902,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 19,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 5,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 50,
+   "kanal": "geo",
+   "titel": "More People? 🌍 Geography Quiz #2 (Round 4 Is a Trap)",
+   "datum": "2026-12-04",
+   "laenge_s": 32.5,
+   "aufrufe": {
+    "tiktok": 459,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 6,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 2,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 51,
+   "kanal": "geo",
+   "titel": "More People? 🌍 Geography Quiz #3 (Round 4 Is a Trap)",
+   "datum": "2026-12-05",
+   "laenge_s": 32.5,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -1230,47 +1424,47 @@
  ],
  "naechste_posts": [
   {
-   "teil": 39,
+   "teil": 41,
    "kanal": "ene",
-   "titel": "Who Is Richer? 💰 Country Quiz #3 (Two Rounds Are Almost a Tie)",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #5 (Round 4 Is a Trap)",
    "plattform": "youtube",
-   "datum": "2026-12-04T20:00:00+01:00"
+   "datum": "2026-12-05T20:00:00+01:00"
   },
   {
-   "teil": 45,
+   "teil": 54,
    "kanal": "de",
-   "titel": "Wer ist reicher? 💰 Länder-Quiz #2 (Runde 2 ist fast ein Unentschieden)",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #4 (Runde 2: nur 4 % Unterschied)",
    "plattform": "youtube",
-   "datum": "2026-12-04T20:00:00+01:00"
+   "datum": "2026-12-05T20:00:00+01:00"
   },
   {
-   "teil": 50,
+   "teil": 57,
    "kanal": "geo",
-   "titel": "More People? 🌍 Geography Quiz #2 (Round 4 Is a Trap)",
+   "titel": "More People? 🌍 Geography Quiz #4 (Round 4 Is a Trap)",
    "plattform": "youtube",
-   "datum": "2026-12-04T20:00:00+01:00"
+   "datum": "2026-12-05T20:00:00+01:00"
   },
   {
-   "teil": 39,
+   "teil": 41,
    "kanal": "ene",
-   "titel": "Who Is Richer? 💰 Country Quiz #3 (Two Rounds Are Almost a Tie)",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #5 (Round 4 Is a Trap)",
    "plattform": "tiktok",
-   "datum": "2026-12-04T20:30:00+01:00"
+   "datum": "2026-12-05T20:30:00+01:00"
   },
   {
-   "teil": 45,
+   "teil": 54,
    "kanal": "de",
-   "titel": "Wer ist reicher? 💰 Länder-Quiz #2 (Runde 2 ist fast ein Unentschieden)",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #4 (Runde 2: nur 4 % Unterschied)",
    "plattform": "tiktok",
-   "datum": "2026-12-04T20:30:00+01:00"
+   "datum": "2026-12-05T20:30:00+01:00"
   },
   {
-   "teil": 50,
+   "teil": 57,
    "kanal": "geo",
-   "titel": "More People? 🌍 Geography Quiz #2 (Round 4 Is a Trap)",
+   "titel": "More People? 🌍 Geography Quiz #4 (Round 4 Is a Trap)",
    "plattform": "tiktok",
-   "datum": "2026-12-04T20:30:00+01:00"
+   "datum": "2026-12-05T20:30:00+01:00"
   }
  ],
- "geplant_bis": "2026-12-06T20:30:00+01:00"
+ "geplant_bis": "2026-12-07T20:30:00+01:00"
 }
