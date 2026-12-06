@@ -1,22 +1,22 @@
 {
- "stand": "2026-12-05T18:52:00+01:00",
- "erzeugt": "2026-12-05T18:50+01:00",
+ "stand": "2026-12-06T18:55:00+01:00",
+ "erzeugt": "2026-12-06T18:51+01:00",
  "ziel_monat": {
   "monat": "2026-12",
   "aufrufe": 300000,
   "follower": 1000
  },
  "summen": {
-  "aufrufe_7t": 3559,
-  "aufrufe_7t_vorwoche": 1523,
-  "aufrufe_monat": 3298,
+  "aufrufe_7t": 9052,
+  "aufrufe_7t_vorwoche": 891,
+  "aufrufe_monat": 8938,
   "follower": {
-   "tiktok": 7,
-   "youtube": 10
+   "tiktok": 11,
+   "youtube": 12
   },
   "median_aufrufe_ab_48h": {
-   "tiktok": 235.0,
-   "youtube": 176.0
+   "tiktok": 241,
+   "youtube": 198.0
   }
  },
  "kanaele": [
@@ -27,7 +27,7 @@
    "status": "aktiv",
    "follower": {
     "tiktok": 3,
-    "youtube": 5
+    "youtube": 6
    }
   },
   {
@@ -36,8 +36,8 @@
    "sprache": "de",
    "status": "aktiv",
    "follower": {
-    "tiktok": 3,
-    "youtube": 4
+    "tiktok": 5,
+    "youtube": 5
    }
   },
   {
@@ -46,7 +46,7 @@
    "sprache": "en",
    "status": "aktiv",
    "follower": {
-    "tiktok": 1,
+    "tiktok": 3,
     "youtube": 1
    }
   }
@@ -164,8 +164,8 @@
   },
   {
    "datum": "2026-12-03",
-   "tiktok": 0,
-   "youtube": 0
+   "tiktok": null,
+   "youtube": 5640
   },
   {
    "datum": "2026-12-04",
@@ -176,6 +176,11 @@
    "datum": "2026-12-05",
    "tiktok": 0,
    "youtube": 0
+  },
+  {
+   "datum": "2026-12-06",
+   "tiktok": 0,
+   "youtube": null
   }
  ],
  "videos": [
@@ -915,19 +920,19 @@
    "datum": "2026-12-05",
    "laenge_s": 34.9,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 238,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
+    "tiktok": 1,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "teilen": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "bindung_prozent": {
@@ -1050,11 +1055,11 @@
    "datum": "2026-12-03",
    "laenge_s": 28.0,
    "aufrufe": {
-    "tiktok": 233,
+    "tiktok": 234,
     "youtube": 1038
    },
    "likes": {
-    "tiktok": 5,
+    "tiktok": 4,
     "youtube": 7
    },
    "kommentare": {
@@ -1077,7 +1082,7 @@
    "datum": "2026-12-04",
    "laenge_s": 37.5,
    "aufrufe": {
-    "tiktok": 715,
+    "tiktok": 716,
     "youtube": null
    },
    "likes": {
@@ -1104,11 +1109,11 @@
    "datum": "2026-12-04",
    "laenge_s": 36.0,
    "aufrufe": {
-    "tiktok": 718,
+    "tiktok": 792,
     "youtube": null
    },
    "likes": {
-    "tiktok": 9,
+    "tiktok": 12,
     "youtube": null
    },
    "kommentare": {
@@ -1131,19 +1136,46 @@
    "datum": "2026-12-05",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 250,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
+    "tiktok": 4,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
     "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 41,
+   "kanal": "ene",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #5 (Round 4 Is a Trap)",
+   "datum": "2026-12-05",
+   "laenge_s": 36.5,
+   "aufrufe": {
+    "tiktok": 235,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
     "youtube": null
    },
    "bindung_prozent": {
@@ -1158,24 +1190,24 @@
    "datum": "2026-12-03",
    "laenge_s": 20.0,
    "aufrufe": {
-    "tiktok": 1,
-    "youtube": null
+    "tiktok": 3,
+    "youtube": 1146
    },
    "likes": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 3
    },
    "kommentare": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "teilen": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": null
+    "youtube": 35.0
    }
   },
   {
@@ -1185,24 +1217,24 @@
    "datum": "2026-12-03",
    "laenge_s": 28.5,
    "aufrufe": {
-    "tiktok": 584,
-    "youtube": null
+    "tiktok": 593,
+    "youtube": 215
    },
    "likes": {
-    "tiktok": 8,
-    "youtube": null
+    "tiktok": 9,
+    "youtube": 2
    },
    "kommentare": {
-    "tiktok": 0,
-    "youtube": null
+    "tiktok": 1,
+    "youtube": 0
    },
    "teilen": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": null
+    "youtube": 70.2
    }
   },
   {
@@ -1212,7 +1244,7 @@
    "datum": "2026-12-04",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": 827,
+    "tiktok": 858,
     "youtube": null
    },
    "likes": {
@@ -1239,15 +1271,15 @@
    "datum": "2026-12-04",
    "laenge_s": 38.0,
    "aufrufe": {
-    "tiktok": 348,
+    "tiktok": 548,
     "youtube": null
    },
    "likes": {
-    "tiktok": 4,
+    "tiktok": 9,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": 0,
+    "tiktok": 3,
     "youtube": null
    },
    "teilen": {
@@ -1266,92 +1298,11 @@
    "datum": "2026-12-05",
    "laenge_s": 37.5,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 881,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": null,
-    "youtube": null
-   },
-   "teilen": {
-    "tiktok": null,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
-   "teil": 47,
-   "kanal": "geo",
-   "titel": "More People? 🌍 Geography Quiz #1 (Round 4 Is a Trap)",
-   "datum": "2026-12-03",
-   "laenge_s": 25.5,
-   "aufrufe": {
-    "tiktok": 3,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "teilen": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
-   "teil": 48,
-   "kanal": "geo",
-   "titel": "Which Is Bigger? 🗺️ Geography Quiz #1 (Round 4 Is a Trap)",
-   "datum": "2026-12-03",
-   "laenge_s": 22.5,
-   "aufrufe": {
-    "tiktok": 904,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": 19,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": 4,
-    "youtube": null
-   },
-   "teilen": {
-    "tiktok": 0,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
-   "teil": 49,
-   "kanal": "geo",
-   "titel": "Which Is Bigger? 🗺️ Geography Quiz #2 (Round 4 Is a Trap)",
-   "datum": "2026-12-04",
-   "laenge_s": 36.0,
-   "aufrufe": {
-    "tiktok": 902,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": 19,
+    "tiktok": 11,
     "youtube": null
    },
    "kommentare": {
@@ -1368,17 +1319,125 @@
    }
   },
   {
+   "teil": 47,
+   "kanal": "geo",
+   "titel": "More People? 🌍 Geography Quiz #1 (Round 4 Is a Trap)",
+   "datum": "2026-12-03",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": 4,
+    "youtube": 1328
+   },
+   "likes": {
+    "tiktok": 0,
+    "youtube": 15
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": 2
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 43.1
+   }
+  },
+  {
+   "teil": 48,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #1 (Round 4 Is a Trap)",
+   "datum": "2026-12-03",
+   "laenge_s": 22.5,
+   "aufrufe": {
+    "tiktok": 908,
+    "youtube": 541
+   },
+   "likes": {
+    "tiktok": 19,
+    "youtube": 4
+   },
+   "kommentare": {
+    "tiktok": 4,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 31.1
+   }
+  },
+  {
+   "teil": 49,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #2 (Round 4 Is a Trap)",
+   "datum": "2026-12-04",
+   "laenge_s": 36.0,
+   "aufrufe": {
+    "tiktok": 904,
+    "youtube": 1393
+   },
+   "likes": {
+    "tiktok": 19,
+    "youtube": 13
+   },
+   "kommentare": {
+    "tiktok": 5,
+    "youtube": 1
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 38.9
+   }
+  },
+  {
    "teil": 50,
    "kanal": "geo",
    "titel": "More People? 🌍 Geography Quiz #2 (Round 4 Is a Trap)",
    "datum": "2026-12-04",
    "laenge_s": 32.5,
    "aufrufe": {
-    "tiktok": 459,
-    "youtube": null
+    "tiktok": 471,
+    "youtube": 1247
    },
    "likes": {
     "tiktok": 6,
+    "youtube": 1
+   },
+   "kommentare": {
+    "tiktok": 2,
+    "youtube": 0
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": 33.8
+   }
+  },
+  {
+   "teil": 51,
+   "kanal": "geo",
+   "titel": "More People? 🌍 Geography Quiz #3 (Round 4 Is a Trap)",
+   "datum": "2026-12-05",
+   "laenge_s": 32.5,
+   "aufrufe": {
+    "tiktok": 705,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 2,
     "youtube": null
    },
    "kommentare": {
@@ -1395,11 +1454,146 @@
    }
   },
   {
-   "teil": 51,
-   "kanal": "geo",
-   "titel": "More People? 🌍 Geography Quiz #3 (Round 4 Is a Trap)",
+   "teil": 52,
+   "kanal": "ene",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #6 (Round 2 Is Decided by 14 Cents)",
+   "datum": "2026-12-06",
+   "laenge_s": 32.0,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 54,
+   "kanal": "de",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #4 (Runde 2: nur 4 % Unterschied)",
    "datum": "2026-12-05",
    "laenge_s": 32.5,
+   "aufrufe": {
+    "tiktok": 685,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 7,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 55,
+   "kanal": "de",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #5 (Runde 2: nur 5 % Unterschied)",
+   "datum": "2026-12-06",
+   "laenge_s": 32.5,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 57,
+   "kanal": "geo",
+   "titel": "More People? 🌍 Geography Quiz #4 (Round 4 Is a Trap)",
+   "datum": "2026-12-05",
+   "laenge_s": 36.0,
+   "aufrufe": {
+    "tiktok": 682,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 14,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 2,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 58,
+   "kanal": "geo",
+   "titel": "More People? 🌍 Geography Quiz #5 (Round 4 Is a Trap)",
+   "datum": "2026-12-06",
+   "laenge_s": 38.0,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 72,
+   "kanal": "ene",
+   "titel": "Who Is Richer? 💰 Country Quiz #8 (Round 2 Is Almost a Tie)",
+   "datum": "2026-12-06",
+   "laenge_s": 27.5,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -1424,47 +1618,47 @@
  ],
  "naechste_posts": [
   {
-   "teil": 41,
+   "teil": 53,
    "kanal": "ene",
-   "titel": "Which Costs More? 🍔 Big Mac Quiz #5 (Round 4 Is a Trap)",
+   "titel": "Who Is Richer? 💰 Country Quiz #5 (Round 2: Only 4% Apart)",
    "plattform": "youtube",
-   "datum": "2026-12-05T20:00:00+01:00"
+   "datum": "2026-12-06T20:00:00+01:00"
   },
   {
-   "teil": 54,
+   "teil": 56,
    "kanal": "de",
-   "titel": "Wer ist reicher? 💰 Länder-Quiz #4 (Runde 2: nur 4 % Unterschied)",
+   "titel": "Mehr Einwohner? 🌍 Länder-Quiz #3 (Runde 2 ist fast ein Unentschieden)",
    "plattform": "youtube",
-   "datum": "2026-12-05T20:00:00+01:00"
+   "datum": "2026-12-06T20:00:00+01:00"
   },
   {
-   "teil": 57,
+   "teil": 59,
    "kanal": "geo",
-   "titel": "More People? 🌍 Geography Quiz #4 (Round 4 Is a Trap)",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #3 (Round 4 Is a Trap)",
    "plattform": "youtube",
-   "datum": "2026-12-05T20:00:00+01:00"
+   "datum": "2026-12-06T20:00:00+01:00"
   },
   {
-   "teil": 41,
+   "teil": 53,
    "kanal": "ene",
-   "titel": "Which Costs More? 🍔 Big Mac Quiz #5 (Round 4 Is a Trap)",
+   "titel": "Who Is Richer? 💰 Country Quiz #5 (Round 2: Only 4% Apart)",
    "plattform": "tiktok",
-   "datum": "2026-12-05T20:30:00+01:00"
+   "datum": "2026-12-06T20:30:00+01:00"
   },
   {
-   "teil": 54,
+   "teil": 56,
    "kanal": "de",
-   "titel": "Wer ist reicher? 💰 Länder-Quiz #4 (Runde 2: nur 4 % Unterschied)",
+   "titel": "Mehr Einwohner? 🌍 Länder-Quiz #3 (Runde 2 ist fast ein Unentschieden)",
    "plattform": "tiktok",
-   "datum": "2026-12-05T20:30:00+01:00"
+   "datum": "2026-12-06T20:30:00+01:00"
   },
   {
-   "teil": 57,
+   "teil": 59,
    "kanal": "geo",
-   "titel": "More People? 🌍 Geography Quiz #4 (Round 4 Is a Trap)",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #3 (Round 4 Is a Trap)",
    "plattform": "tiktok",
-   "datum": "2026-12-05T20:30:00+01:00"
+   "datum": "2026-12-06T20:30:00+01:00"
   }
  ],
- "geplant_bis": "2026-12-07T20:30:00+01:00"
+ "geplant_bis": "2026-12-08T20:30:00+01:00"
 }
