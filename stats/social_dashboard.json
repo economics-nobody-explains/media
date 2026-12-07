@@ -1,22 +1,22 @@
 {
- "stand": "2026-12-06T18:55:00+01:00",
- "erzeugt": "2026-12-06T18:51+01:00",
+ "stand": "2026-12-07T18:55:00+01:00",
+ "erzeugt": "2026-12-07T18:50+01:00",
  "ziel_monat": {
   "monat": "2026-12",
   "aufrufe": 300000,
   "follower": 1000
  },
  "summen": {
-  "aufrufe_7t": 9052,
-  "aufrufe_7t_vorwoche": 891,
-  "aufrufe_monat": 8938,
+  "aufrufe_7t": 16829,
+  "aufrufe_7t_vorwoche": 903,
+  "aufrufe_monat": 16829,
   "follower": {
    "tiktok": 11,
-   "youtube": 12
+   "youtube": 16
   },
   "median_aufrufe_ab_48h": {
-   "tiktok": 241,
-   "youtube": 198.0
+   "tiktok": 246.5,
+   "youtube": 205
   }
  },
  "kanaele": [
@@ -37,7 +37,7 @@
    "status": "aktiv",
    "follower": {
     "tiktok": 5,
-    "youtube": 5
+    "youtube": 6
    }
   },
   {
@@ -47,7 +47,7 @@
    "status": "aktiv",
    "follower": {
     "tiktok": 3,
-    "youtube": 1
+    "youtube": 4
    }
   }
  ],
@@ -169,8 +169,8 @@
   },
   {
    "datum": "2026-12-04",
-   "tiktok": 0,
-   "youtube": 0
+   "tiktok": null,
+   "youtube": 7891
   },
   {
    "datum": "2026-12-05",
@@ -179,6 +179,11 @@
   },
   {
    "datum": "2026-12-06",
+   "tiktok": 0,
+   "youtube": null
+  },
+  {
+   "datum": "2026-12-07",
    "tiktok": 0,
    "youtube": null
   }
@@ -1109,7 +1114,7 @@
    "datum": "2026-12-04",
    "laenge_s": 36.0,
    "aufrufe": {
-    "tiktok": 792,
+    "tiktok": 793,
     "youtube": null
    },
    "likes": {
@@ -1136,7 +1141,7 @@
    "datum": "2026-12-05",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": 250,
+    "tiktok": 253,
     "youtube": null
    },
    "likes": {
@@ -1163,7 +1168,7 @@
    "datum": "2026-12-05",
    "laenge_s": 36.5,
    "aufrufe": {
-    "tiktok": 235,
+    "tiktok": 237,
     "youtube": null
    },
    "likes": {
@@ -1190,7 +1195,7 @@
    "datum": "2026-12-03",
    "laenge_s": 20.0,
    "aufrufe": {
-    "tiktok": 3,
+    "tiktok": 4,
     "youtube": 1146
    },
    "likes": {
@@ -1217,7 +1222,7 @@
    "datum": "2026-12-03",
    "laenge_s": 28.5,
    "aufrufe": {
-    "tiktok": 593,
+    "tiktok": 595,
     "youtube": 215
    },
    "likes": {
@@ -1244,7 +1249,7 @@
    "datum": "2026-12-04",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": 858,
+    "tiktok": 861,
     "youtube": null
    },
    "likes": {
@@ -1271,7 +1276,7 @@
    "datum": "2026-12-04",
    "laenge_s": 38.0,
    "aufrufe": {
-    "tiktok": 548,
+    "tiktok": 556,
     "youtube": null
    },
    "likes": {
@@ -1298,11 +1303,11 @@
    "datum": "2026-12-05",
    "laenge_s": 37.5,
    "aufrufe": {
-    "tiktok": 881,
+    "tiktok": 905,
     "youtube": null
    },
    "likes": {
-    "tiktok": 11,
+    "tiktok": 12,
     "youtube": null
    },
    "kommentare": {
@@ -1352,7 +1357,7 @@
    "datum": "2026-12-03",
    "laenge_s": 22.5,
    "aufrufe": {
-    "tiktok": 908,
+    "tiktok": 911,
     "youtube": 541
    },
    "likes": {
@@ -1379,7 +1384,7 @@
    "datum": "2026-12-04",
    "laenge_s": 36.0,
    "aufrufe": {
-    "tiktok": 904,
+    "tiktok": 908,
     "youtube": 1393
    },
    "likes": {
@@ -1406,7 +1411,7 @@
    "datum": "2026-12-04",
    "laenge_s": 32.5,
    "aufrufe": {
-    "tiktok": 471,
+    "tiktok": 474,
     "youtube": 1247
    },
    "likes": {
@@ -1433,11 +1438,11 @@
    "datum": "2026-12-05",
    "laenge_s": 32.5,
    "aufrufe": {
-    "tiktok": 705,
+    "tiktok": 713,
     "youtube": null
    },
    "likes": {
-    "tiktok": 2,
+    "tiktok": 3,
     "youtube": null
    },
    "kommentare": {
@@ -1460,19 +1465,46 @@
    "datum": "2026-12-06",
    "laenge_s": 32.0,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 253,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
+    "tiktok": 1,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
     "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 53,
+   "kanal": "ene",
+   "titel": "Who Is Richer? 💰 Country Quiz #5 (Round 2: Only 4% Apart)",
+   "datum": "2026-12-06",
+   "laenge_s": 36.5,
+   "aufrufe": {
+    "tiktok": 227,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 2,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 3,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
     "youtube": null
    },
    "bindung_prozent": {
@@ -1487,7 +1519,7 @@
    "datum": "2026-12-05",
    "laenge_s": 32.5,
    "aufrufe": {
-    "tiktok": 685,
+    "tiktok": 894,
     "youtube": null
    },
    "likes": {
@@ -1514,19 +1546,46 @@
    "datum": "2026-12-06",
    "laenge_s": 32.5,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 234,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
+    "tiktok": 3,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
     "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 56,
+   "kanal": "de",
+   "titel": "Mehr Einwohner? 🌍 Länder-Quiz #3 (Runde 2 ist fast ein Unentschieden)",
+   "datum": "2026-12-06",
+   "laenge_s": 32.5,
+   "aufrufe": {
+    "tiktok": 214,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 3,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
     "youtube": null
    },
    "bindung_prozent": {
@@ -1541,11 +1600,11 @@
    "datum": "2026-12-05",
    "laenge_s": 36.0,
    "aufrufe": {
-    "tiktok": 682,
+    "tiktok": 704,
     "youtube": null
    },
    "likes": {
-    "tiktok": 14,
+    "tiktok": 16,
     "youtube": null
    },
    "kommentare": {
@@ -1567,6 +1626,114 @@
    "titel": "More People? 🌍 Geography Quiz #5 (Round 4 Is a Trap)",
    "datum": "2026-12-06",
    "laenge_s": 38.0,
+   "aufrufe": {
+    "tiktok": 303,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 8,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 2,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 59,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #3 (Round 4 Is a Trap)",
+   "datum": "2026-12-06",
+   "laenge_s": 35.5,
+   "aufrufe": {
+    "tiktok": 181,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 5,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 60,
+   "kanal": "ene",
+   "titel": "Who Is Richer? 💰 Country Quiz #6 (Round 2: Only 4% Apart)",
+   "datum": "2026-12-07",
+   "laenge_s": 38.5,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 62,
+   "kanal": "de",
+   "titel": "Mehr Einwohner? 🌍 Länder-Quiz #4 (Runde 4 ist eine Falle)",
+   "datum": "2026-12-07",
+   "laenge_s": 38.5,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 64,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #4 (Round 4 Is a Trap)",
+   "datum": "2026-12-07",
+   "laenge_s": 31.5,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -1595,6 +1762,60 @@
    "datum": "2026-12-06",
    "laenge_s": 27.5,
    "aufrufe": {
+    "tiktok": 205,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 3,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 73,
+   "kanal": "ene",
+   "titel": "Who Is Richer? 💰 Country Quiz #9 (Round 2: Only 5% Apart)",
+   "datum": "2026-12-07",
+   "laenge_s": 37.5,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 90,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #6 (Round 4 Is a Trap)",
+   "datum": "2026-12-07",
+   "laenge_s": 25.5,
+   "aufrufe": {
     "tiktok": null,
     "youtube": null
    },
@@ -1618,47 +1839,47 @@
  ],
  "naechste_posts": [
   {
-   "teil": 53,
+   "teil": 61,
    "kanal": "ene",
-   "titel": "Who Is Richer? 💰 Country Quiz #5 (Round 2: Only 4% Apart)",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #7 (Round 2: Only 4% Apart)",
    "plattform": "youtube",
-   "datum": "2026-12-06T20:00:00+01:00"
+   "datum": "2026-12-07T20:00:00+01:00"
   },
   {
-   "teil": 56,
+   "teil": 63,
    "kanal": "de",
-   "titel": "Mehr Einwohner? 🌍 Länder-Quiz #3 (Runde 2 ist fast ein Unentschieden)",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #6 (Runde 2: nur 1 % Unterschied)",
    "plattform": "youtube",
-   "datum": "2026-12-06T20:00:00+01:00"
+   "datum": "2026-12-07T20:00:00+01:00"
   },
   {
-   "teil": 59,
+   "teil": 65,
    "kanal": "geo",
-   "titel": "Which Is Bigger? 🗺️ Geography Quiz #3 (Round 4 Is a Trap)",
+   "titel": "More People? 🌍 Geography Quiz #6 (Round 2: Only 6% Apart)",
    "plattform": "youtube",
-   "datum": "2026-12-06T20:00:00+01:00"
+   "datum": "2026-12-07T20:00:00+01:00"
   },
   {
-   "teil": 53,
+   "teil": 61,
    "kanal": "ene",
-   "titel": "Who Is Richer? 💰 Country Quiz #5 (Round 2: Only 4% Apart)",
+   "titel": "Which Costs More? 🍔 Big Mac Quiz #7 (Round 2: Only 4% Apart)",
    "plattform": "tiktok",
-   "datum": "2026-12-06T20:30:00+01:00"
+   "datum": "2026-12-07T20:30:00+01:00"
   },
   {
-   "teil": 56,
+   "teil": 63,
    "kanal": "de",
-   "titel": "Mehr Einwohner? 🌍 Länder-Quiz #3 (Runde 2 ist fast ein Unentschieden)",
+   "titel": "Wer ist reicher? 💰 Länder-Quiz #6 (Runde 2: nur 1 % Unterschied)",
    "plattform": "tiktok",
-   "datum": "2026-12-06T20:30:00+01:00"
+   "datum": "2026-12-07T20:30:00+01:00"
   },
   {
-   "teil": 59,
+   "teil": 65,
    "kanal": "geo",
-   "titel": "Which Is Bigger? 🗺️ Geography Quiz #3 (Round 4 Is a Trap)",
+   "titel": "More People? 🌍 Geography Quiz #6 (Round 2: Only 6% Apart)",
    "plattform": "tiktok",
-   "datum": "2026-12-06T20:30:00+01:00"
+   "datum": "2026-12-07T20:30:00+01:00"
   }
  ],
- "geplant_bis": "2026-12-08T20:30:00+01:00"
+ "geplant_bis": "2026-12-11T18:00:00+01:00"
 }
