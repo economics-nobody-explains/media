@@ -1,22 +1,22 @@
 {
- "stand": "2026-12-17T18:55:00+01:00",
- "erzeugt": "2026-12-17T18:51+01:00",
+ "stand": "2026-12-18T18:52:00+01:00",
+ "erzeugt": "2026-12-18T18:51+01:00",
  "ziel_monat": {
   "monat": "2026-12",
   "aufrufe": 300000,
   "follower": 1000
  },
  "summen": {
-  "aufrufe_7t": 33835,
-  "aufrufe_7t_vorwoche": 57762,
-  "aufrufe_monat": 100535,
+  "aufrufe_7t": 31967,
+  "aufrufe_7t_vorwoche": 58371,
+  "aufrufe_monat": 107167,
   "follower": {
-   "tiktok": 46,
-   "youtube": 66
+   "tiktok": 51,
+   "youtube": 74
   },
   "median_aufrufe_ab_48h": {
-   "tiktok": 253,
-   "youtube": 1074.5
+   "tiktok": 252,
+   "youtube": 1070.0
   }
  },
  "kanaele": [
@@ -37,7 +37,7 @@
    "status": "aktiv",
    "follower": {
     "tiktok": 19,
-    "youtube": 25
+    "youtube": 30
    }
   },
   {
@@ -46,8 +46,8 @@
    "sprache": "en",
    "status": "aktiv",
    "follower": {
-    "tiktok": 23,
-    "youtube": 35
+    "tiktok": 28,
+    "youtube": 38
    }
   },
   {
@@ -59,11 +59,6 @@
   }
  ],
  "taeglich": [
-  {
-   "datum": "2026-11-18",
-   "tiktok": null,
-   "youtube": 265
-  },
   {
    "datum": "2026-11-19",
    "tiktok": null,
@@ -196,8 +191,8 @@
   },
   {
    "datum": "2026-12-15",
-   "tiktok": 0,
-   "youtube": null
+   "tiktok": null,
+   "youtube": 6632
   },
   {
    "datum": "2026-12-16",
@@ -206,6 +201,11 @@
   },
   {
    "datum": "2026-12-17",
+   "tiktok": 0,
+   "youtube": null
+  },
+  {
+   "datum": "2026-12-18",
    "tiktok": 0,
    "youtube": null
   }
@@ -1271,7 +1271,7 @@
    "datum": "2026-12-04",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": 876,
+    "tiktok": 877,
     "youtube": 1649
    },
    "likes": {
@@ -1379,7 +1379,7 @@
    "datum": "2026-12-03",
    "laenge_s": 22.5,
    "aufrufe": {
-    "tiktok": 919,
+    "tiktok": 920,
     "youtube": 644
    },
    "likes": {
@@ -1433,7 +1433,7 @@
    "datum": "2026-12-04",
    "laenge_s": 32.5,
    "aufrufe": {
-    "tiktok": 481,
+    "tiktok": 483,
     "youtube": 1494
    },
    "likes": {
@@ -1541,7 +1541,7 @@
    "datum": "2026-12-05",
    "laenge_s": 32.5,
    "aufrufe": {
-    "tiktok": 917,
+    "tiktok": 919,
     "youtube": 1428
    },
    "likes": {
@@ -1731,23 +1731,23 @@
    "laenge_s": 31.5,
    "aufrufe": {
     "tiktok": 670,
-    "youtube": null
+    "youtube": 1
    },
    "likes": {
     "tiktok": 5,
-    "youtube": null
+    "youtube": 0
    },
    "kommentare": {
     "tiktok": 2,
-    "youtube": null
+    "youtube": 0
    },
    "teilen": {
     "tiktok": 1,
-    "youtube": null
+    "youtube": 0
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": null
+    "youtube": 28.6
    }
   },
   {
@@ -1811,7 +1811,7 @@
    "datum": "2026-12-07",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": 648,
+    "tiktok": 649,
     "youtube": 1534
    },
    "likes": {
@@ -1838,7 +1838,7 @@
    "datum": "2026-12-07",
    "laenge_s": 31.0,
    "aufrufe": {
-    "tiktok": 193,
+    "tiktok": 194,
     "youtube": 1705
    },
    "likes": {
@@ -1946,7 +1946,7 @@
    "datum": "2026-12-08",
    "laenge_s": 39.0,
    "aufrufe": {
-    "tiktok": 251,
+    "tiktok": 252,
     "youtube": 1199
    },
    "likes": {
@@ -2270,7 +2270,7 @@
    "datum": "2026-12-09",
    "laenge_s": 37.0,
    "aufrufe": {
-    "tiktok": 348,
+    "tiktok": 352,
     "youtube": 1267
    },
    "likes": {
@@ -2378,7 +2378,7 @@
    "datum": "2026-12-10",
    "laenge_s": 33.0,
    "aufrufe": {
-    "tiktok": 223,
+    "tiktok": 224,
     "youtube": 1151
    },
    "likes": {
@@ -2513,7 +2513,7 @@
    "datum": "2026-12-07",
    "laenge_s": 25.5,
    "aufrufe": {
-    "tiktok": 244,
+    "tiktok": 245,
     "youtube": 2114
    },
    "likes": {
@@ -2594,7 +2594,7 @@
    "datum": "2026-12-11",
    "laenge_s": 35.5,
    "aufrufe": {
-    "tiktok": 248,
+    "tiktok": 253,
     "youtube": 1591
    },
    "likes": {
@@ -2621,7 +2621,7 @@
    "datum": "2026-12-11",
    "laenge_s": 39.5,
    "aufrufe": {
-    "tiktok": 225,
+    "tiktok": 229,
     "youtube": 1140
    },
    "likes": {
@@ -2675,7 +2675,7 @@
    "datum": "2026-12-11",
    "laenge_s": 36.5,
    "aufrufe": {
-    "tiktok": 319,
+    "tiktok": 325,
     "youtube": 2158
    },
    "likes": {
@@ -2683,7 +2683,7 @@
     "youtube": 17
    },
    "kommentare": {
-    "tiktok": 4,
+    "tiktok": 5,
     "youtube": 3
    },
    "teilen": {
@@ -2810,7 +2810,7 @@
    "datum": "2026-12-11",
    "laenge_s": 33.5,
    "aufrufe": {
-    "tiktok": 201,
+    "tiktok": 202,
     "youtube": 1567
    },
    "likes": {
@@ -2837,11 +2837,11 @@
    "datum": "2026-12-09",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": 1934,
+    "tiktok": 1935,
     "youtube": 1329
    },
    "likes": {
-    "tiktok": 16,
+    "tiktok": 15,
     "youtube": 12
    },
    "kommentare": {
@@ -2864,15 +2864,15 @@
    "datum": "2026-12-11",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": 300,
+    "tiktok": 305,
     "youtube": 1290
    },
    "likes": {
-    "tiktok": 3,
+    "tiktok": 4,
     "youtube": 30
    },
    "kommentare": {
-    "tiktok": 1,
+    "tiktok": 2,
     "youtube": 3
    },
    "teilen": {
@@ -3026,7 +3026,7 @@
    "datum": "2026-12-12",
    "laenge_s": 33.0,
    "aufrufe": {
-    "tiktok": 368,
+    "tiktok": 369,
     "youtube": 867
    },
    "likes": {
@@ -3053,7 +3053,7 @@
    "datum": "2026-12-12",
    "laenge_s": 30.5,
    "aufrufe": {
-    "tiktok": 213,
+    "tiktok": 216,
     "youtube": 1506
    },
    "likes": {
@@ -3080,7 +3080,7 @@
    "datum": "2026-12-12",
    "laenge_s": 26.0,
    "aufrufe": {
-    "tiktok": 239,
+    "tiktok": 240,
     "youtube": 1551
    },
    "likes": {
@@ -3161,7 +3161,7 @@
    "datum": "2026-12-13",
    "laenge_s": 27.7,
    "aufrufe": {
-    "tiktok": 740,
+    "tiktok": 746,
     "youtube": null
    },
    "likes": {
@@ -3189,7 +3189,7 @@
    "laenge_s": 37.0,
    "aufrufe": {
     "tiktok": 688,
-    "youtube": 2
+    "youtube": 3
    },
    "likes": {
     "tiktok": 6,
@@ -3205,7 +3205,7 @@
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": 100.0
+    "youtube": 64.9
    }
   },
   {
@@ -3242,7 +3242,7 @@
    "datum": "2026-12-13",
    "laenge_s": 40.0,
    "aufrufe": {
-    "tiktok": 258,
+    "tiktok": 260,
     "youtube": 1235
    },
    "likes": {
@@ -3323,7 +3323,7 @@
    "datum": "2026-12-13",
    "laenge_s": 25.5,
    "aufrufe": {
-    "tiktok": 458,
+    "tiktok": 467,
     "youtube": 1373
    },
    "likes": {
@@ -3378,19 +3378,19 @@
    "laenge_s": 35.5,
    "aufrufe": {
     "tiktok": 285,
-    "youtube": null
+    "youtube": 1
    },
    "likes": {
     "tiktok": 5,
-    "youtube": null
+    "youtube": 0
    },
    "kommentare": {
     "tiktok": 1,
-    "youtube": null
+    "youtube": 0
    },
    "teilen": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "bindung_prozent": {
     "tiktok": null,
@@ -3405,23 +3405,23 @@
    "laenge_s": 29.1,
    "aufrufe": {
     "tiktok": 267,
-    "youtube": null
+    "youtube": 2
    },
    "likes": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "kommentare": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "teilen": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": null
+    "youtube": 58.4
    }
   },
   {
@@ -3512,7 +3512,7 @@
    "datum": "2026-12-14",
    "laenge_s": 33.5,
    "aufrufe": {
-    "tiktok": 288,
+    "tiktok": 295,
     "youtube": 1065
    },
    "likes": {
@@ -3539,7 +3539,7 @@
    "datum": "2026-12-14",
    "laenge_s": 28.0,
    "aufrufe": {
-    "tiktok": 294,
+    "tiktok": 295,
     "youtube": 1118
    },
    "likes": {
@@ -3566,7 +3566,7 @@
    "datum": "2026-12-14",
    "laenge_s": 23.0,
    "aufrufe": {
-    "tiktok": 528,
+    "tiktok": 529,
     "youtube": 1701
    },
    "likes": {
@@ -3593,7 +3593,7 @@
    "datum": "2026-12-14",
    "laenge_s": 30.5,
    "aufrufe": {
-    "tiktok": 268,
+    "tiktok": 274,
     "youtube": 20
    },
    "likes": {
@@ -3674,24 +3674,24 @@
    "datum": "2026-12-15",
    "laenge_s": 22.6,
    "aufrufe": {
-    "tiktok": 97,
-    "youtube": null
+    "tiktok": 98,
+    "youtube": 5
    },
    "likes": {
     "tiktok": 2,
-    "youtube": null
+    "youtube": 0
    },
    "kommentare": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "teilen": {
     "tiktok": 0,
-    "youtube": null
+    "youtube": 0
    },
    "bindung_prozent": {
     "tiktok": null,
-    "youtube": null
+    "youtube": 39.8
    }
   },
   {
@@ -3809,7 +3809,7 @@
    "datum": "2026-12-15",
    "laenge_s": 31.0,
    "aufrufe": {
-    "tiktok": 141,
+    "tiktok": 142,
     "youtube": 1425
    },
    "likes": {
@@ -3836,11 +3836,11 @@
    "datum": "2026-12-15",
    "laenge_s": 31.0,
    "aufrufe": {
-    "tiktok": 829,
+    "tiktok": 849,
     "youtube": 1233
    },
    "likes": {
-    "tiktok": 12,
+    "tiktok": 13,
     "youtube": 7
    },
    "kommentare": {
@@ -3863,7 +3863,7 @@
    "datum": "2026-12-15",
    "laenge_s": 30.5,
    "aufrufe": {
-    "tiktok": 113,
+    "tiktok": 134,
     "youtube": 1125
    },
    "likes": {
@@ -3890,7 +3890,7 @@
    "datum": "2026-12-16",
    "laenge_s": 27.8,
    "aufrufe": {
-    "tiktok": 230,
+    "tiktok": 231,
     "youtube": null
    },
    "likes": {
@@ -3944,7 +3944,7 @@
    "datum": "2026-12-16",
    "laenge_s": 22.0,
    "aufrufe": {
-    "tiktok": 229,
+    "tiktok": 237,
     "youtube": null
    },
    "likes": {
@@ -3971,11 +3971,11 @@
    "datum": "2026-12-16",
    "laenge_s": 34.0,
    "aufrufe": {
-    "tiktok": 86,
+    "tiktok": 87,
     "youtube": null
    },
    "likes": {
-    "tiktok": 2,
+    "tiktok": 3,
     "youtube": null
    },
    "kommentare": {
@@ -3998,7 +3998,7 @@
    "datum": "2026-12-16",
    "laenge_s": 33.5,
    "aufrufe": {
-    "tiktok": 110,
+    "tiktok": 111,
     "youtube": null
    },
    "likes": {
@@ -4025,7 +4025,7 @@
    "datum": "2026-12-16",
    "laenge_s": 41.5,
    "aufrufe": {
-    "tiktok": 75,
+    "tiktok": 76,
     "youtube": null
    },
    "likes": {
@@ -4052,7 +4052,7 @@
    "datum": "2026-12-16",
    "laenge_s": 23.0,
    "aufrufe": {
-    "tiktok": 157,
+    "tiktok": 160,
     "youtube": null
    },
    "likes": {
@@ -4079,7 +4079,7 @@
    "datum": "2026-12-16",
    "laenge_s": 24.5,
    "aufrufe": {
-    "tiktok": 192,
+    "tiktok": 287,
     "youtube": null
    },
    "likes": {
@@ -4106,7 +4106,7 @@
    "datum": "2026-12-16",
    "laenge_s": 22.5,
    "aufrufe": {
-    "tiktok": 99,
+    "tiktok": 150,
     "youtube": null
    },
    "likes": {
@@ -4114,7 +4114,7 @@
     "youtube": null
    },
    "kommentare": {
-    "tiktok": 0,
+    "tiktok": 1,
     "youtube": null
    },
    "teilen": {
@@ -4133,7 +4133,7 @@
    "datum": "2026-12-13",
    "laenge_s": 17.5,
    "aufrufe": {
-    "tiktok": 439,
+    "tiktok": 443,
     "youtube": 1146
    },
    "likes": {
@@ -4160,7 +4160,7 @@
    "datum": "2026-12-14",
    "laenge_s": 31.5,
    "aufrufe": {
-    "tiktok": 279,
+    "tiktok": 280,
     "youtube": 1089
    },
    "likes": {
@@ -4187,11 +4187,11 @@
    "datum": "2026-12-15",
    "laenge_s": 25.0,
    "aufrufe": {
-    "tiktok": 223,
+    "tiktok": 240,
     "youtube": 876
    },
    "likes": {
-    "tiktok": 2,
+    "tiktok": 3,
     "youtube": 6
    },
    "kommentare": {
@@ -4214,7 +4214,7 @@
    "datum": "2026-12-16",
    "laenge_s": 25.5,
    "aufrufe": {
-    "tiktok": 298,
+    "tiktok": 302,
     "youtube": null
    },
    "likes": {
@@ -4241,19 +4241,19 @@
    "datum": "2026-12-17",
    "laenge_s": 35.5,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 98,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "teilen": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "bindung_prozent": {
@@ -4268,19 +4268,46 @@
    "datum": "2026-12-17",
    "laenge_s": 29.9,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 240,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
     "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 160,
+   "kanal": "ene",
+   "titel": "Higher Inflation? 📈 Money Quiz #7 (Round 4 Is a Trap)",
+   "datum": "2026-12-17",
+   "laenge_s": 35.5,
+   "aufrufe": {
+    "tiktok": 253,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
     "youtube": null
    },
    "bindung_prozent": {
@@ -4295,19 +4322,19 @@
    "datum": "2026-12-17",
    "laenge_s": 31.0,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 102,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
+    "tiktok": 1,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": null,
+    "tiktok": 1,
     "youtube": null
    },
    "teilen": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "bindung_prozent": {
@@ -4321,6 +4348,141 @@
    "titel": "Wo kostet er mehr? 🍔 Big-Mac-Quiz #7 (Runde 4 ist eine Falle)",
    "datum": "2026-12-17",
    "laenge_s": 33.0,
+   "aufrufe": {
+    "tiktok": 229,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 4,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 164,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #14 (Round 4 Is a Trap)",
+   "datum": "2026-12-17",
+   "laenge_s": 30.5,
+   "aufrufe": {
+    "tiktok": 234,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 6,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 165,
+   "kanal": "geo",
+   "titel": "More Neighbours? 🗺️ Geography Quiz #7 (Round 2: Only 2 Apart)",
+   "datum": "2026-12-17",
+   "laenge_s": 31.0,
+   "aufrufe": {
+    "tiktok": 159,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 4,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 166,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #15 (Round 4 Is a Trap)",
+   "datum": "2026-12-17",
+   "laenge_s": 31.0,
+   "aufrufe": {
+    "tiktok": 1271,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 22,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 11,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 167,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #16 (Round 2: Only 8% Apart)",
+   "datum": "2026-12-17",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": 421,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": 1,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": 0,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 168,
+   "kanal": "ene",
+   "titel": "Higher Inflation? 📈 Money Quiz #8 (Round 4 Is a Trap)",
+   "datum": "2026-12-18",
+   "laenge_s": 35.0,
    "aufrufe": {
     "tiktok": null,
     "youtube": null
@@ -4343,10 +4505,145 @@
    }
   },
   {
-   "teil": 164,
+   "teil": 169,
+   "kanal": "ene",
+   "titel": "Even Newton Lost Money on This Stock 📉",
+   "datum": "2026-12-18",
+   "laenge_s": 24.4,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 171,
+   "kanal": "de",
+   "titel": "Wer liegt nördlicher? 🌐 Hauptstadt-Quiz #1 (Runde 3 ist eine Falle)",
+   "datum": "2026-12-18",
+   "laenge_s": 27.0,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 172,
+   "kanal": "de",
+   "titel": "Wer ist grösser? 🗺️ Länder-Quiz #10 (Runde 3 ist eine Falle)",
+   "datum": "2026-12-18",
+   "laenge_s": 25.5,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 174,
    "kanal": "geo",
-   "titel": "Which Is Bigger? 🗺️ Geography Quiz #14 (Round 4 Is a Trap)",
-   "datum": "2026-12-17",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #17 (Round 3 Is a Trap)",
+   "datum": "2026-12-18",
+   "laenge_s": 25.0,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 175,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #18 (Round 2: Only 9% Apart)",
+   "datum": "2026-12-18",
+   "laenge_s": 30.0,
+   "aufrufe": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "likes": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "kommentare": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "teilen": {
+    "tiktok": null,
+    "youtube": null
+   },
+   "bindung_prozent": {
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "teil": 176,
+   "kanal": "geo",
+   "titel": "Who Is Richer? 💰 Geography Quiz #8 (Round 2: Only 5% Apart)",
+   "datum": "2026-12-18",
    "laenge_s": 30.5,
    "aufrufe": {
     "tiktok": null,
@@ -4370,52 +4667,25 @@
    }
   },
   {
-   "teil": 165,
-   "kanal": "geo",
-   "titel": "More Neighbours? 🗺️ Geography Quiz #7 (Round 2: Only 2 Apart)",
+   "teil": 178,
+   "kanal": "de",
+   "titel": "Wer ist grösser? 🗺️ Länder-Quiz #11 (Runde 3 ist eine Falle)",
    "datum": "2026-12-17",
-   "laenge_s": 31.0,
+   "laenge_s": 25.5,
    "aufrufe": {
-    "tiktok": null,
+    "tiktok": 243,
     "youtube": null
    },
    "likes": {
-    "tiktok": null,
+    "tiktok": 9,
     "youtube": null
    },
    "kommentare": {
-    "tiktok": null,
+    "tiktok": 1,
     "youtube": null
    },
    "teilen": {
-    "tiktok": null,
-    "youtube": null
-   },
-   "bindung_prozent": {
-    "tiktok": null,
-    "youtube": null
-   }
-  },
-  {
-   "teil": 166,
-   "kanal": "geo",
-   "titel": "Which Is Bigger? 🗺️ Geography Quiz #15 (Round 4 Is a Trap)",
-   "datum": "2026-12-17",
-   "laenge_s": 31.0,
-   "aufrufe": {
-    "tiktok": null,
-    "youtube": null
-   },
-   "likes": {
-    "tiktok": null,
-    "youtube": null
-   },
-   "kommentare": {
-    "tiktok": null,
-    "youtube": null
-   },
-   "teilen": {
-    "tiktok": null,
+    "tiktok": 0,
     "youtube": null
    },
    "bindung_prozent": {
@@ -4426,47 +4696,47 @@
  ],
  "naechste_posts": [
   {
-   "teil": 160,
+   "teil": 170,
    "kanal": "ene",
-   "titel": "Higher Inflation? 📈 Money Quiz #7 (Round 4 Is a Trap)",
+   "titel": "Higher Inflation? 📈 Money Quiz #9 (Round 4 Is a Trap)",
    "plattform": "youtube",
-   "datum": "2026-12-17T20:00:00+01:00"
+   "datum": "2026-12-18T20:00:00+01:00"
   },
   {
-   "teil": 167,
-   "kanal": "geo",
-   "titel": "Which Is Bigger? 🗺️ Geography Quiz #16 (Round 2: Only 8% Apart)",
-   "plattform": "youtube",
-   "datum": "2026-12-17T20:00:00+01:00"
-  },
-  {
-   "teil": 178,
+   "teil": 173,
    "kanal": "de",
-   "titel": "Wer ist grösser? 🗺️ Länder-Quiz #11 (Runde 3 ist eine Falle)",
+   "titel": "Wo kostet er mehr? 🍔 Big-Mac-Quiz #8 (Runde 3 ist eine Falle)",
    "plattform": "youtube",
-   "datum": "2026-12-17T20:00:00+01:00"
+   "datum": "2026-12-18T20:00:00+01:00"
   },
   {
-   "teil": 160,
+   "teil": 177,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #19 (Round 2: Only 8% Apart)",
+   "plattform": "youtube",
+   "datum": "2026-12-18T20:00:00+01:00"
+  },
+  {
+   "teil": 170,
    "kanal": "ene",
-   "titel": "Higher Inflation? 📈 Money Quiz #7 (Round 4 Is a Trap)",
+   "titel": "Higher Inflation? 📈 Money Quiz #9 (Round 4 Is a Trap)",
    "plattform": "tiktok",
-   "datum": "2026-12-17T20:30:00+01:00"
+   "datum": "2026-12-18T20:30:00+01:00"
   },
   {
-   "teil": 167,
-   "kanal": "geo",
-   "titel": "Which Is Bigger? 🗺️ Geography Quiz #16 (Round 2: Only 8% Apart)",
-   "plattform": "tiktok",
-   "datum": "2026-12-17T20:30:00+01:00"
-  },
-  {
-   "teil": 178,
+   "teil": 173,
    "kanal": "de",
-   "titel": "Wer ist grösser? 🗺️ Länder-Quiz #11 (Runde 3 ist eine Falle)",
+   "titel": "Wo kostet er mehr? 🍔 Big-Mac-Quiz #8 (Runde 3 ist eine Falle)",
    "plattform": "tiktok",
-   "datum": "2026-12-17T20:30:00+01:00"
+   "datum": "2026-12-18T20:30:00+01:00"
+  },
+  {
+   "teil": 177,
+   "kanal": "geo",
+   "titel": "Which Is Bigger? 🗺️ Geography Quiz #19 (Round 2: Only 8% Apart)",
+   "plattform": "tiktok",
+   "datum": "2026-12-18T20:30:00+01:00"
   }
  ],
- "geplant_bis": "2026-12-19T20:30:00+01:00"
+ "geplant_bis": "2026-12-20T20:30:00+01:00"
 }
